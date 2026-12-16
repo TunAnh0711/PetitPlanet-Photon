@@ -2,6 +2,14 @@
 
 <h1>⚡ Photon · Petit Planet</h1>
 
+<p>
+  <a href="https://discord.gg/MKUZWrzP8">
+    <img src="https://img.shields.io/badge/JOIN%20MY%20SERVER-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="JOIN MY SERVER - Discord" />
+  </a>
+  <br>
+  <strong><a href="https://discord.gg/MKUZWrzP8">JOIN MY SERVER · https://discord.gg/MKUZWrzP8</a></strong>
+</p>
+
 <p><strong>Petit Planet · 星布谷地</strong> — In-Game Assistant Panel for Windows (PC, x64)</p>
 
 <p>
