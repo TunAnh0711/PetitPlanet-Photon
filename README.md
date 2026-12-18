@@ -10,14 +10,15 @@
   <strong><a href="https://discord.gg/MKUZWrzP8">JOIN MY SERVER · https://discord.gg/MKUZWrzP8</a></strong>
 </p>
 
-<p><strong>Petit Planet · 星布谷地</strong> — In-Game Assistant Panel for Windows (PC, x64)</p>
+<p><strong>Petit Planet · 星布谷地</strong> — In-Game Assistant Panel for Windows (PC, x64)<br><strong>Photon v2</strong> — Rust core + xLua + GDI+ standalone overlay + C# WPF control panel</p>
 
 <p>
   <img src="https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=flat-square" alt="Platform: Windows x64" />
-  <img src="https://img.shields.io/badge/Standard-C%2B%2B20-00599C?style=flat-square" alt="Language: C++20" />
-  <img src="https://img.shields.io/badge/Renderer-DX11%20%7C%20DX12-6C5CE7?style=flat-square" alt="Renderer: DX11 / DX12" />
+  <img src="https://img.shields.io/badge/Core-Rust%20%2B%20xLua-DEA584?style=flat-square" alt="Core: Rust + xLua" />
+  <img src="https://img.shields.io/badge/Overlay-GDI%2B%20Layered%20Window-6C5CE7?style=flat-square" alt="Overlay: GDI+ layered window" />
+  <img src="https://img.shields.io/badge/Panel-C%23%20.NET%2010%20WPF%20%2B%20Obfuscar-512BD4?style=flat-square" alt="Panel: C# .NET 10 WPF + Obfuscar" />
   <img src="https://img.shields.io/badge/UI-VI%20%C2%B7%20EN%20%C2%B7%20ZH-00B894?style=flat-square" alt="Languages: VI / EN / ZH" />
-  <img src="https://img.shields.io/badge/Build-CMake%20%2B%20MSVC-00B4D8?style=flat-square" alt="Build: CMake + MSVC" />
+  <img src="https://img.shields.io/badge/Build-Cargo%20%2B%20PowerShell-00B4D8?style=flat-square" alt="Build: Cargo + PowerShell" />
 </p>
 
 <p>
@@ -44,41 +45,41 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>🤖 Tự động hóa &amp; Câu cá thông minh</strong><br>
-      <sub>Smart Automation, Fishing, Cooking &amp; Dialog</sub>
+      <strong>👁️ World ESP trên overlay GDI+ riêng</strong><br>
+      <sub>Standalone GDI+ ESP Overlay · Iris Pill &amp; 2D Box</sub>
       <ul>
-        <li>Thu hoạch theo khu vực (hoa, cây trồng, sương, khoáng, côn trùng, sinh vật biển) kèm bộ lọc <code>ConfigId</code> / từ khóa.</li>
-        <li>Tưới nụ hoa theo lô, nhận thưởng hằng ngày 1 chạm, tự ăn khi hết thể lực &amp; tự bỏ túi tạm (chế độ nhiều người chơi).</li>
-        <li>Câu cá <b>móc ngay (Instant Hook)</b>, tự kéo cần (Auto-Reel) kèm tự dọn âm thanh cuộn dây, <b>Auto-Cook</b> nhiều phần &amp; tua nhanh / tự bỏ qua hội thoại.</li>
+        <li>Hai kiểu hiển thị: <b>Iris Pill</b> (chấm + thẻ tên bo góc) và <b>Khung 2D cổ điển</b>, tự sắp xếp xa → gần, chống đè nhãn.</li>
+        <li><b>13 danh mục</b>: Cá, Côn trùng, Hải sản, Quặng, Cây, Nấm, Hoa, Cây trồng, NPC, Người chơi, Rương/Đồ rơi, Sương, Sao băng — mỗi loại một màu.</li>
+        <li><b>Đường kẻ ESP (snapline) nét đậm 2 px</b>, chọn gốc <b>Body / Feet / Bottom</b>; làm nổi bật &amp; lọc sinh vật <b>Tím / Vàng / Cầu vồng</b>, phép chiếu hành tinh hình cầu.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <strong>👁️ ESP chính xác &amp; Soi bài TuTu</strong><br>
-      <sub>Precision World ESP &amp; TuTu Card ESP</sub>
+      <strong>🤖 Tự động hóa, Câu cá &amp; Nấu ăn thông minh</strong><br>
+      <sub>Auto Gather, Fishing, Cooking, Dialogue &amp; Daily Claim</sub>
       <ul>
-        <li>Hai giao diện hiển thị: <b>Iris Pill</b> (chấm + thẻ nền tối gọn gàng) và <b>Khung 2D cổ điển</b>, hỗ trợ chống đè chữ và đường kẻ ngắm.</li>
-        <li>Làm nổi bật &amp; lọc sinh vật <b>Hiếm (Tím)</b> / <b>Huyền Thoại (Vàng)</b>, phép chiếu hành tinh hình cầu.</li>
-        <li><b>TuTu Card ESP</b>: bảng nổi bên phải theo dõi lá bài đã lộ của đối thủ trong bàn chơi bài TuTu.</li>
+        <li><b>Auto Gather</b>: tự nhặt đồ, chặt cây, rung cây ăn quả, đào quặng, bắt hải sản / côn trùng / sao băng, gom sương, tưới nụ &amp; thu hoạch cây trồng.</li>
+        <li><b>Behavior</b>: tự ăn khi hết thể lực, tự vứt túi tạm gọn gàng (multiplayer), tạm dừng khi có người chơi gần, tự tìm &amp; farm đảo, bay Noclip tự động, chỉ bắt sinh vật Hiếm+, hành vi giống người thật.</li>
+        <li><b>Câu cá &amp; Nấu ăn</b>: Auto Fish, Auto Recast Rod, Fast NetCast, Ocean Line Anti-Snap; chọn công thức đã học, mục tiêu phần ăn, giữ phẩm chất Vàng/3★, nấu theo mẻ &amp; tự nấu tới mục tiêu.</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>🧭 Di chuyển, Dịch chuyển &amp; Xây dựng</strong><br>
-      <sub>Movement, Teleport &amp; Island Builder</sub>
+      <strong>🧭 Di chuyển, Dịch chuyển, Xây dựng &amp; Tiện ích</strong><br>
+      <sub>Movement, Teleport, Builder, QoL &amp; Outfit</sub>
       <ul>
-        <li>Di chuyển tự do (giữ va chạm), xuyên tường (Noclip), bay theo hướng camera, nhảy mọi nơi &amp; nhảy thêm trên không.</li>
-        <li><b>Alt + Click</b> dịch chuyển tới tâm ngắm, TP tới Quest đang theo dõi, TP tới NPC trên đảo &amp; lưu tọa độ đa cảnh.</li>
-        <li>Xây đảo thoải mái: zoom không giới hạn (bỏ sương mù khi zoom xa), góc nhìn từ trên xuống, phóng to cọ, nới tải khu vực &amp; đặt đồ mọi nơi.</li>
+        <li><b>Di chuyển</b>: Noclip + tốc độ, nhảy cao / nhảy trên không, Free Camera, <b>Alt + Click</b> dịch chuyển tới tâm ngắm, tốc độ game (TimeScale), gỡ kẹt 1 chạm.</li>
+        <li><b>Camera &amp; Thế giới</b>: FOV tùy chỉnh, góc nhìn thứ nhất, mở khóa FPS + giới hạn FPS, ẩn HUD game, tắt mờ thế giới, chỉnh giờ trong ngày &amp; thời tiết.</li>
+        <li><b>TP &amp; Build</b>: TP tới Quest, lưu Waypoint, TP tới người chơi / NPC trên đảo, nhận thưởng hằng ngày 1 chạm, zoom xây dựng không giới hạn, camera từ trên xuống, cọ địa hình, nới tải &amp; đặt đồ mọi nơi.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <strong>🛡️ Kiến trúc C++20 ưu tiên an toàn</strong><br>
-      <sub>Safety-First Architecture &amp; Recovery</sub>
+      <strong>🛡️ Kiến trúc Rust v2 — không vá game, không hook DXGI</strong><br>
+      <sub>Zero-Patch Rust Core, xLua Bridge &amp; WPF Control Panel</sub>
       <ul>
-        <li><b>FaultGuard</b>: cô lập lỗi SEH / ngoại lệ theo từng module — lỗi một tính năng không làm sập cả game.</li>
-        <li><b>Safe Mode</b>: tự kiểm tra dấu vân tay <code>GameAssembly.dll</code> khi game cập nhật để giữ an toàn cho các hook.</li>
-        <li>Phím <kbd>End</kbd> <b>Tắt khẩn cấp (Panic Stop)</b> toàn bộ chức năng ngay lập tức; tự sao lưu cấu hình sang <code>.bak</code>.</li>
+        <li><b>Không sửa <code>.text</code>, không MinHook, không hook Present DX11/DX12</b>: mượn luồng chính xLua qua hoán đổi con trỏ <code>lua_pcall</code> / <code>lua_pcallk</code> trong <code>.data</code> và chạy lõi Lua <code>photon_core.lua</code> đã rút gọn.</li>
+        <li><b>Overlay độc lập</b> (<code>WS_EX_LAYERED</code> + GDI+ DIB), payload <code>Photon.pht2</code> mã hóa <b>AES-256-GCM</b>, bản <b>Key</b> kích hoạt qua Cloudflare Worker (chữ ký ECDSA P-256, gắn HWID) và bản <b>NoKey</b> mở sẵn.</li>
+        <li><b>PhotonPanel.exe</b> — bảng điều khiển C# .NET 10 WPF (10 tab, IPC Named Pipe, xem log, sửa config, kích hoạt key, PANIC STOP), mã hóa tên &amp; chuỗi bằng Obfuscar.</li>
       </ul>
     </td>
   </tr>
@@ -91,74 +92,150 @@
 <a id="vi"></a>
 ### Tiếng Việt
 
-**Photon** là bảng hỗ trợ trong game dành cho **Petit Planet (星布谷地)** bản PC (Windows x64). Menu hỗ trợ **Tiếng Việt · English · 简体中文** (chuyển nhanh ở nút **VI / EN / ZH** góc trên bên phải).
+**Photon v2** là bảng hỗ trợ trong game dành cho **Petit Planet (星布谷地)** bản PC (Windows x64). Toàn bộ menu overlay hỗ trợ **Tiếng Việt · English · 简体中文** (chuyển nhanh ở nút **VI / EN / ZH** góc trên bên phải).
 
 1. **Mở game** *Petit Planet* và vào màn hình chính / trong đảo.
-2. **Chạy `Photon_Loader.exe`** (đặt cùng thư mục với `Photon.dll`).
-3. Trong cửa sổ game, bấm <kbd>`</kbd> (phím cạnh số `1`) để **bật / tắt Menu** (đổi được trong **Settings → Menu Hotkey**).
+2. **Chạy `PhotonPanel.exe`** → chọn đường dẫn `PetitPlanet.exe` (nếu chưa có) → bấm **Chạy Photon_Loader (Inject)**. (Hoặc chạy trực tiếp `Photon_Loader.exe` đặt cùng thư mục với `Photon.pht2` / `Photon.dll`.)
+3. Trong cửa sổ game, bấm <kbd>`</kbd> (phím cạnh số `1`) để **bật / tắt Menu**.
 4. Bấm <kbd>End</kbd> để **Tắt khẩn cấp (Panic Stop)** toàn bộ tính năng; bấm lại lần nữa để khôi phục.
+
+> Bản **Key** cần kích hoạt key `PHOTON-...` ở màn hình mở đầu (hoặc trong tab **Launcher &amp; Key** của PhotonPanel). Bản **NoKey** dùng được ngay không cần key.
 
 <a id="en"></a>
 ### English
 
-**Photon** is an in-game assistant panel for the PC (Windows x64) version of **Petit Planet (星布谷地)** with full **Vietnamese / English / Simplified Chinese** UI switching (**VI / EN / ZH** in the top-right corner).
+**Photon v2** is an in-game assistant panel for the PC (Windows x64) version of **Petit Planet (星布谷地)** with full **Vietnamese / English / Simplified Chinese** UI switching (**VI / EN / ZH** in the top-right corner).
 
 1. **Launch** *Petit Planet* first.
-2. **Run `Photon_Loader.exe`** (keep it in the same folder as `Photon.dll`).
-3. Press <kbd>`</kbd> (left of `1`) inside the game window to **toggle the menu** (customizable under **Settings → Menu Hotkey**).
+2. **Run `PhotonPanel.exe`** → pick `PetitPlanet.exe` (if needed) → click **Run Photon_Loader (Inject)**. (Or run `Photon_Loader.exe` directly, kept in the same folder as `Photon.pht2` / `Photon.dll`.)
+3. Press <kbd>`</kbd> (left of `1`) inside the game window to **toggle the menu**.
 4. Press <kbd>End</kbd> for an immediate **Emergency Panic Stop** across all active modules; press again to restore.
+
+> The **Key** build requires activating a `PHOTON-...` key on the gate screen (or in the **Launcher &amp; Key** tab of PhotonPanel). The **NoKey** build is unlocked out of the box.
 
 <a id="zh"></a>
 ### 简体中文
 
-**Photon** 是为《星布谷地 (Petit Planet)》PC 版（Windows x64）打造的游戏内辅助面板，支持**越南语 / 英语 / 简体中文**即时切换（面板右上角 **VI / EN / ZH**）。
+**Photon v2** 是为《星布谷地 (Petit Planet)》PC 版（Windows x64）打造的游戏内辅助面板，支持**越南语 / 英语 / 简体中文**即时切换（面板右上角 **VI / EN / ZH**）。
 
 1. 先**启动游戏**并进入场景。
-2. 将 `Photon_Loader.exe` 与 `Photon.dll` 放在同一目录后**运行 `Photon_Loader.exe`**。
-3. 在游戏窗口内按 <kbd>`</kbd>（数字 `1` 左侧按键）**显示或隐藏菜单**（可在 **设置 → 菜单快捷键** 中修改）。
+2. **运行 `PhotonPanel.exe`** → 选择 `PetitPlanet.exe` 路径 → 点击 **运行 Photon_Loader (注入)**（也可直接运行与 `Photon.pht2` / `Photon.dll` 同目录的 `Photon_Loader.exe`）。
+3. 在游戏窗口内按 <kbd>`</kbd>（数字 `1` 左侧按键）**显示或隐藏菜单**。
 4. 按 <kbd>End</kbd> 键**紧急停止**所有功能，再按一次恢复。
+
+> **Key** 版需在激活界面（或 PhotonPanel 的 **Launcher &amp; Key** 页）输入 `PHOTON-...` 卡密；**NoKey** 版开箱即用。
 
 #### Phím mặc định & Tệp cấu hình · Default Controls & Files · 默认按键与文件
 
 | Mục · Item · 项目 | Giá trị · Value · 说明 |
 | :--- | :--- |
-| **Bật / tắt Menu · Toggle Menu · 菜单开关** | <kbd>`</kbd> (phím `~` / `VK_OEM_3`, đổi được trong Settings) |
+| **Bật / tắt Menu · Toggle Menu · 菜单开关** | <kbd>`</kbd> (phím `~` / `VK_OEM_3`) |
 | **Tắt khẩn cấp · Panic Stop · 紧急停止** | <kbd>End</kbd> |
-| **Click dịch chuyển · Aim Teleport · 准星传送** | <kbd>Alt</kbd> + Click (khi bật Teleport) |
-| **Cấu hình chính · Config · 主配置** | `photon_config.json` (bản dự phòng tự động: `photon_config.json.bak`) |
-| **Nhật ký hoạt động · Runtime Log · 运行日志** | `photon.log` |
+| **Click dịch chuyển · Aim Teleport · 准星传送** | <kbd>Alt</kbd> + Click (khi bật Aim Teleport) |
+| **Cấu hình · Config · 主配置** | `%TEMP%\photon_ipc\config.json` |
+| **Nhật ký · Runtime Log · 运行日志** | `%TEMP%\photon_ipc\photon.log` |
+| **IPC Panel ↔ DLL** | Named Pipe `\\.\pipe\PhotonV2Ipc` (NDJSON) |
+| **Bản quyền (bản Key) · License cache · 授权缓存** | `photon_license.json` (cạnh DLL, chạy offline tối đa 24 giờ) |
 
 ---
 
 <a id="screenshots"></a>
-## 📸 Hình ảnh thực tế · Screenshots · 界面预览
+## 📸 Hình ảnh giao diện · Screenshots · 界面预览
+
+> Ảnh chụp trực tiếp từ overlay **Photon v2** (giao diện tiếng Anh, 1100×680), render từ chính mã nguồn UI bằng `cargo run --example ui_preview`.
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <strong>Player &amp; Movement</strong><br>
-      <sub>Stamina, FPS/TimeScale, Edit Camera, Free Move / Noclip / Air Jump</sub><br><br>
-      <img src="./image/movement-en.png" alt="Photon Player and Movement tab" width="420" />
+      <strong>ESP &amp; Categories</strong><br>
+      <sub>Iris Pill / 2D Box, 13 category chips, Max Range, Max Labels, Snaplines, Snap Origin, Rare filter</sub><br><br>
+      <img src="./image/overlay-esp.png" alt="Photon ESP tab" width="420" />
     </td>
     <td align="center" width="50%">
-      <strong>Teleport &amp; Navigation</strong><br>
-      <sub>Alt+Click Aim TP, Tracked Quest TP, Island NPC TP &amp; Waypoints</sub><br><br>
-      <img src="./image/teleport-en.png" alt="Photon Teleport tab" width="420" />
+      <strong>ESP in action — Iris Pill + bold snaplines</strong><br>
+      <sub>2 px snaplines from Player Body, rare tiers [PURPLE] / [GOLD], tags &amp; distance</sub><br><br>
+      <img src="./image/overlay-esp-pill.png" alt="Photon ESP Iris Pill in action" width="420" />
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <strong>Automation, Fishing &amp; Auto-Cook</strong><br>
-      <sub>Area Collector, Instant Fish, Auto-Cook, Daily Claim &amp; Dialog Assist</sub><br><br>
-      <img src="./image/automation-en.png" alt="Photon Automation tab" width="420" />
+      <strong>ESP in action — Classic 2D Box</strong><br>
+      <sub>2D marker boxes with bold snaplines, far-to-near draw order</sub><br><br>
+      <img src="./image/overlay-esp-box.png" alt="Photon ESP 2D Box in action" width="420" />
     </td>
     <td align="center" width="50%">
-      <strong>ESP &amp; TuTu Card ESP</strong><br>
-      <sub>Iris Pill / Classic 2D markers, Rare Tier Filter &amp; TuTu Card Overlay</sub><br><br>
-      <img src="./image/esp-en.png" alt="Photon ESP tab" width="420" />
+      <strong>Movement &amp; Camera</strong><br>
+      <sub>Noclip, Free Jump / Air Jump, Free Camera, Aim Teleport, TimeScale, FOV, FPP, FPS Cap, Time &amp; Weather</sub><br><br>
+      <img src="./image/overlay-movement.png" alt="Photon Movement and Camera tab" width="420" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Auto Gather &amp; Behavior</strong><br>
+      <sub>Auto Loot, Chop / Shake / Mine, Catch Seafood / Insects / Stars, Dew, Water &amp; Harvest, Human-Like Behavior</sub><br><br>
+      <img src="./image/overlay-collect.png" alt="Photon Collector tab" width="420" />
+    </td>
+    <td align="center" width="50%">
+      <strong>Fishing &amp; Cooking</strong><br>
+      <sub>Auto Fish, Auto Recast, Fast NetCast, Ocean Anti-Snap, learned recipe picker, Target, Quality, Batch cook</sub><br><br>
+      <img src="./image/overlay-fish-cook.png" alt="Photon Fish and Cook tab" width="420" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Teleport &amp; Build</strong><br>
+      <sub>TP to Quest, Save Waypoint, Daily Claim, Builder Zoom / Top-Down / Brush / Load Bypass, Players &amp; NPC targets</sub><br><br>
+      <img src="./image/overlay-tp-build.png" alt="Photon Teleport and Build tab" width="420" />
+    </td>
+    <td align="center" width="50%">
+      <strong>Outfit — Browse clothes</strong><br>
+      <sub>Sets / Hidden / By type catalog, Wear full set, piece-level toggle, ✓ worn markers</sub><br><br>
+      <img src="./image/overlay-outfit-browser.png" alt="Photon Outfit browser tab" width="420" />
     </td>
   </tr>
 </table>
+
+<details>
+<summary><strong>Xem thêm ảnh · More screenshots · 更多截图 (Dialogue, QoL, Outfit, Settings, Key activation)</strong></summary>
+<br>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Dialogue &amp; Cutscene</strong><br>
+      <sub>Auto Skip Dialogue, Fast-Forward + Speed, Auto Reply #1, Auto Skip Cutscene</sub><br><br>
+      <img src="./image/overlay-dialog.png" alt="Photon Dialogue tab" width="420" />
+    </td>
+    <td align="center" width="50%">
+      <strong>QoL Tools &amp; Collection Tracker</strong><br>
+      <sub>Friend Crop Market scan, Server Unstuck, Island Lighting presets, Tracker HUD &amp; counter</sub><br><br>
+      <img src="./image/overlay-qol.png" alt="Photon QoL tab" width="420" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Outfit — Worn &amp; Slots</strong><br>
+      <sub>Currently worn pieces, 5 saved outfit slots, Restore original outfit, keep on scene change</sub><br><br>
+      <img src="./image/overlay-outfit.png" alt="Photon Outfit worn and slots view" width="420" />
+    </td>
+    <td align="center" width="50%">
+      <strong>Settings &amp; System</strong><br>
+      <sub>UID Mode, Unlock All Actions, Lua Telemetry Block, Watermark, Bridge / License / HWID / IPC info</sub><br><br>
+      <img src="./image/overlay-settings.png" alt="Photon Settings tab" width="420" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Key Activation (Key build)</strong><br>
+      <sub>PHOTON-... key gate with Paste / Activate / Clear and HWID binding</sub><br><br>
+      <img src="./image/overlay-key-lock.png" alt="Photon key activation screen" width="420" />
+    </td>
+    <td align="center" width="50%" valign="middle">
+      <strong>HUD luôn hiển thị · Always-on HUD · 常驻 HUD</strong><br>
+      <sub>Top-left watermark (Photon · version · connection · fish count) · Top-right Collection Tracker (total, rare, catch rate, last catch) · Bottom toast · Footer hotkey hints</sub>
+    </td>
+  </tr>
+</table>
+</details>
 
 ---
 
@@ -166,61 +243,62 @@
 ## 🧩 Danh sách tính năng chi tiết · Features · 功能列表
 
 <details open>
-<summary><strong>1. Player, Camera &amp; Island Builder — Nhân vật, Camera &amp; Xây đảo · 角色、相机与建造</strong></summary>
+<summary><strong>1. Movement, Camera &amp; World — Di chuyển, Camera &amp; Thế giới · 移动、相机与世界</strong></summary>
 
 | Nhóm · Group | Tiếng Việt | English | 简体中文 |
 | --- | --- | --- | --- |
-| **Cơ bản · Core** | Vô hạn thể lực, gỡ kẹt 1 chạm (khôi phục cảnh) | Infinite stamina, 1-click Unstuck (scene recovery) | 无限体力、一键脱困（场景恢复） |
-| **Hiệu năng &amp; Giờ** | Mở khóa FPS, tắt VSync, chỉnh tốc độ game (`TimeScale`), chỉnh giờ trong ngày (hiển thị) | FPS unlocker, VSync off, TimeScale control, visual Time of Day presets | 解锁帧率、关闭垂直同步、时间倍率、昼夜视觉时间 |
-| **Góc nhìn · Camera** | Đổi FOV, góc nhìn thứ nhất, ẩn nhân vật, tắt sương mù &amp; mờ (DoF / Motion Blur) | Custom FOV, First-Person mode, Hide model, Disable world fog &amp; blur | 视野 FOV、第一人称、隐藏角色、关闭雾效与模糊 |
-| **Xây đảo · Builder** | Bỏ giới hạn zoom xa &amp; bỏ sương khi zoom xa, chỉnh độ mượt/nhạy, góc nhìn từ trên xuống, phóng to cọ địa hình, nâng giới hạn tải &amp; đặt đồ mọi nơi | Unlimited edit zoom + no far fog, camera smoothing/sensitivity, top-down view, bigger brush, load-limit &amp; placement bypass | 无限建造缩放去雾、相机平滑/灵敏度、俯视视角、地形笔刷放大、提高负载上限与任意放置 |
-| **Di chuyển · Move** | Di chuyển tự do (giữ va chạm), xuyên tường (Noclip), bay theo camera, nhảy mọi nơi &amp; nhảy trên không, mở túi đồ khi đang pose dáng | Free move (collision kept), Noclip, camera flight, Jump anywhere / mid-air jump, open bag while posing | 自由移动（保留碰撞）、穿墙、朝相机飞行、任意/二段跳、动作拍照时打开背包 |
+| **Di chuyển · Movement** | Xuyên tường (Noclip) + tốc độ, nhảy cao &amp; nhảy trên không, camera tự do (FreeCam), <kbd>Alt</kbd> + Click dịch chuyển tới tâm ngắm, tốc độ game (TimeScale), gỡ kẹt (+2.5 m) | Noclip + speed, Free Jump &amp; Air Jumps, Free Camera, <kbd>Alt</kbd> + Click Aim Teleport, Game Speed (TimeScale), Unstuck (+2.5 m) | 穿墙及速度、跳跃与空中跳、自由镜头、<kbd>Alt</kbd>+点击准星传送、游戏速度（TimeScale）、脱困（+2.5 m） |
+| **Camera** | FOV tùy chỉnh, góc nhìn thứ nhất (FPP), mở khóa FPS, giới hạn FPS, ẩn HUD game | Custom FOV, First-Person view (FPP), Unlock FPS, FPS Cap, Hide Game UI | 自定义 FOV、第一人称、解锁帧率、帧率上限、隐藏游戏 UI |
+| **Thế giới · World** | Tắt mờ thế giới (DoF / Blur), ghi đè giờ trong ngày + giờ, chọn thời tiết (Weather ID) | Disable World Blur, Override Time of Day + Hour, Weather ID selector | 关闭世界模糊、覆盖昼夜时间与小时、天气 ID 选择 |
+| **Trang phục · Outfit** | Đang mặc &amp; 5 slot đã lưu, chọn đồ theo Set / Set ẩn / Theo loại, mặc cả set, khôi phục đồ gốc, giữ outfit khi đổi cảnh | Worn &amp; 5 saved slots, Browse clothes by Set / Hidden / Type, Wear full set, Restore original outfit, keep outfit on scene change | 当前穿着与 5 个保存槽位、按套装/隐藏套装/类型选装、整套穿上、恢复原装、切场景保持 |
+| **Cài đặt · Settings** | Chế độ UID (Gốc / Ẩn / Tùy chỉnh), mở túi khi đang pose, mở khóa mọi hành động, chặn telemetry/report của Lua, bật/tắt Watermark &amp; Tracker HUD | UID Mode (Original / Hidden / Custom), Allow Bag While Posing, Unlock All Actions, Lua Telemetry / Report Block, Watermark &amp; Tracker HUD toggles | UID 模式（原始/隐藏/自定义）、摆姿势时可开背包、解锁全部动作、屏蔽 Lua 遥测/上报、水印与统计 HUD 开关 |
 
 </details>
 
 <details open>
-<summary><strong>2. Teleport &amp; Navigation — Dịch chuyển · 传送与导航</strong></summary>
-
-| Tính năng · Feature | Tiếng Việt | English | 简体中文 |
-| --- | --- | --- | --- |
-| **Aim Teleport** | Giữ <kbd>Alt</kbd> + Click / ngắm để dịch chuyển tức thì | <kbd>Alt</kbd> + Click / aim-to-teleport | 按住 <kbd>Alt</kbd> + 点击 / 准星传送 |
-| **Quest Teleport** | Dịch chuyển thẳng tới mục tiêu nhiệm vụ đang theo dõi | One-click teleport to active tracked quest target | 一键传送至当前追踪任务目标 |
-| **NPC Teleport** | Danh sách NPC trên đảo, hỗ trợ tìm lọc theo tên / ID | Island NPC directory with live name / ID filter | 岛屿 NPC 列表，支持按名称 / ID 筛选传送 |
-| **Waypoints** | Lưu, đặt tên &amp; nạp lại nhiều điểm tọa độ ở mọi cảnh | Multi-scene saved waypoints &amp; coordinate manager | 支持跨场景的多点位坐标保存与快速传送 |
-
-</details>
-
-<details>
-<summary><strong>3. Automation, Fishing, Cooking &amp; Dialog — Tự động hóa, Câu cá, Nấu ăn &amp; Hội thoại · 自动化与辅助</strong></summary>
+<summary><strong>2. World ESP — Hiển thị thế giới · 世界透视</strong></summary>
 
 | Nhóm · Group | Tiếng Việt | English | 简体中文 |
 | --- | --- | --- | --- |
-| **Thu thập · Collector** | Hái hoa, thu hoạch cây trồng, **tưới nụ hoa theo lô**, rung cây ăn quả, sương sớm, tài nguyên &amp; đồ rơi, chặt cây / đào quặng | Flowers, crops, **batch Flower Bud watering**, fruit trees, dew, drops/resources, chop trees &amp; mine ore | 采花、收菜、**批量浇花苞**、摇果树、露水、掉落物与砍树挖矿 |
-| **Sinh vật &amp; Câu cá** | Bắt côn trùng, kẹp sinh vật biển, câu cá; **Instant Fish Hook (câu ngay)** + **Auto-Reel** + tự dọn âm thanh cuộn dây | Insects, beach creatures, fish; **Instant Fish Hook**, **Auto-Reel**, and automatic reel audio cleanup | 捕虫、夹海滩生物、钓鱼；**即时上钩** + **自动收线** + 自动清理收线音效 |
-| **Tiện ích đi kèm** | Tự đổi dụng cụ phù hợp, tự ăn khi hết thể lực, tự vứt túi tạm gọn gàng (multiplayer), lọc nhặt whitelist / blacklist theo `ConfigId` hoặc từ khóa | Auto tool switch, auto eat on low stamina, organized multiplayer temp-bag auto-drop, `ConfigId` / keyword filters | 自动切换工具、低体力自动进食、多人模式自动整齐丢弃临时背包、配置 ID / 关键词过滤 |
-| **Nấu ăn · Auto-Cook** | Tự nấu theo công thức đã học tới số lượng mục tiêu, tự xử lý gia vị / `minSize`, hỗ trợ nấu lô (Batch) &amp; tự chuyển đúng nồi/chảo | Auto-cook learned recipes to target count with condiment/minSize handling, cookware auto-switch &amp; batch mode | 按已解锁菜谱自动烹饪至目标份数，支持调味料处理、自动切换厨具与批量烹饪 |
-| **Nhận thưởng &amp; Thoại** | Nhận thưởng hằng ngày 1 chạm (điểm danh, sổ tay, chợ, cấp đầu bếp, kiến trúc, vòng quay, bách khoa); tự thoại, bỏ qua cutscene, tự chọn đáp án 1 &amp; tua nhanh | 1-click Daily Claim (sign-in, handbooks, market, chef/architect rank, wheel, codex); Auto Dialogue, Cutscene Skip, Auto Reply #1 &amp; Fast-Forward | 每日奖励一键领取（签到/手册/市集/职业等级/转盘/图鉴）；自动对话、跳过过场、自动选第1项与快进 |
+| **Kiểu hiển thị · Styles** | **Iris Pill** (chấm + thẻ tên bo góc) hoặc **Khung 2D cổ điển**, phép chiếu hành tinh hình cầu, chống đè nhãn, tối đa 128 nhãn, tầm xa 10–300 m | **Iris Pill** (dot + rounded badge) or **Classic 2D Box**, Sphere Curvature Projection, Avoid Label Overlap, up to 128 labels, 10–300 m range | **Iris 胶囊**（圆点+圆角标签）或**经典 2D 方框**、球面曲率投影、防标签重叠、最多 128 个标签、10–300 m 范围 |
+| **Đường kẻ · Snaplines** | Bật/tắt đường kẻ ESP nét đậm **2 px**, chọn gốc **Body / Feet / Bottom**, chấm gốc người chơi | Bold **2 px** ESP snaplines, Snap Origin **Body / Feet / Bottom**, player anchor dot | 加粗 **2 px** ESP 连线、起点可选**身体/脚部/屏幕底部**、玩家锚点 |
+| **Hiếm · Rare tiers** | Đánh dấu **Tím** (Hiếm) / **Vàng** (Huyền thoại) / **Cầu vồng**, lọc chỉ sinh vật hiếm, hiển thị khoảng cách &amp; thẻ loại `[Fish]`, `[Ore]`, `[NPC]`… | **Purple** (Rare) / **Gold** (Legendary) / **Rainbow** highlights, Only Rare Creatures filter, distance &amp; category tags `[Fish]`, `[Ore]`, `[NPC]`… | **紫色**（稀有）/ **金色**（传说）/ **彩虹**高亮、仅稀有生物过滤、距离与分类标签 `[Fish]`、`[Ore]`、`[NPC]`… |
+| **13 danh mục · Categories** | Cá, Côn trùng, Hải sản, Quặng, Cây, Nấm, Hoa, Cây trồng, NPC, Người chơi, Rương/Đồ rơi, Sương, Sao băng; tạm dừng quét khi vào chế độ xây | Fish, Insects, Seafood, Ore, Trees, Mushrooms, Flowers, Crops, NPCs, Players, Chest/Drop, Dew, Stars; Pause Scan While Building; Reset ESP Defaults | 鱼类、昆虫、海产、矿石、树木、蘑菇、花卉、作物、NPC、玩家、宝箱/掉落、露水、流星；建造时暂停扫描；重置默认 |
 
 </details>
 
 <details>
-<summary><strong>4. ESP, TuTu Card ESP, Stats &amp; Outfit — Hiển thị, Soi bài, Thống kê &amp; Trang phục · 透视、统计与换装</strong></summary>
+<summary><strong>3. Automation, Fishing, Cooking &amp; Dialogue — Tự động hóa, Câu cá, Nấu ăn &amp; Hội thoại · 自动化与辅助</strong></summary>
 
 | Nhóm · Group | Tiếng Việt | English | 简体中文 |
 | --- | --- | --- | --- |
-| **World ESP** | Kiểu **Iris Pill** hoặc **2D Box**, lọc theo danh mục, khoảng cách, thẻ loại, ConfigId, đường kẻ &amp; chống đè chữ | **Iris Pill** &amp; **2D Box** styles, per-category colors, distance, tags, ConfigId, snaplines &amp; anti-overlap | **Iris 胶囊**与 **2D 方框**样式、分类配色、距离、标签、ConfigId、射线与防重叠 |
-| **Lọc Hiếm · Rare Tier** | Đánh dấu riêng &amp; lọc sinh vật **Hiếm (Tím)** / **Huyền Thoại (Vàng)** | Dedicated highlight &amp; filter for **Purple (Rare)** &amp; **Gold (Legendary)** creatures | 单独高亮与过滤**紫色（稀有）**和**金色（传说）**生物 |
-| **TuTu Card ESP** | Overlay góc phải tự theo dõi &amp; giải mã bài đối thủ đã bốc/đánh trong minigame bài TuTu | Real-time right-side overlay decoding known opponent hands in the TuTu tabletop minigame | 图图桌面卡牌透视，实时追踪并解码对手已知手牌 |
-| **Stats &amp; Outfit** | Bảng đếm overlay, tốc độ nhặt &amp; ước tính đạt mục tiêu; đổi trang phục cục bộ với danh mục đồng bộ trực tiếp trong game + 4 slot lưu nhanh | Stats counter with catch-rate &amp; ETA; local Outfit Changer synced with live in-game catalog + quick presets | 悬浮计数面板、捕获速度与目标预估；本地换装（支持游戏内实时同步目录与快捷方案） |
+| **Thu thập · Auto Gather** | Tự nhặt đồ gần đó + tầm nhặt, chặt cây, rung cây ăn quả, đào quặng, bắt hải sản, bắt côn trùng, bắt sao băng, gom sương, tự tưới nụ &amp; cây trồng, tự thu hoạch | Auto Loot Nearby + Collect Range, Chop Trees, Shake Fruit Trees, Mine Ore, Catch Seafood, Catch Insects, Catch Stars, Collect Dew, Auto Water Buds &amp; Crops, Auto Harvest Crops | 附近自动拾取与范围、砍树、摇果树、挖矿、捕海产、捕虫、抓流星、收集露水、自动浇花苞与作物、自动收获 |
+| **Hành vi · Behavior** | Tự ăn khi hết thể lực, tự vứt túi tạm (multiplayer), xếp đồ rơi thành lưới gọn gàng + độ trễ, tạm dừng khi có người chơi gần, tự tìm &amp; farm đảo, bay Noclip tự động, chỉ bắt sinh vật Hiếm+, hành vi giống người thật | Auto Eat on 0 Stamina, Auto Drop Temp Bag (MP), Neat Organized Grid Drop + Delay, Pause When Player Nearby, Auto Seek &amp; Farm Island, Noclip Auto-Fly Farm, Only Catch Rare+ Biota, Human-Like Behavior | 体力为 0 自动进食、自动丢弃临时背包（多人）、整齐网格丢弃与延迟、附近有玩家暂停、自动寻岛刷取、穿墙自动飞行、仅捕稀有+、拟人化行为 |
+| **Câu cá · Fishing** | Tự câu, tự quăng lại cần, Fast NetCast (thả lưới nhanh), chống giật dây ở đại dương | Auto Fish, Auto Recast Rod, Fast NetCast, Ocean Line Anti-Snap | 自动钓鱼、自动重新抛竿、快速撒网、远海防脱线 |
+| **Nấu ăn · Cooking** | Chọn công thức đã học, làm mới danh sách, mục tiêu phần ăn, giữ phẩm chất (Vàng/3★, Tím+Vàng, dùng tất cả), nấu theo mẻ, tự nấu tới mục tiêu; hiển thị nấu được / tiến độ / trạng thái | Learned recipe picker, Refresh recipes, Target servings, Quality protection (Gold/3★, Purple+Gold, Use all), Batch cook, Auto cook to target; Can make / Progress / Status readout | 已学菜谱选择、刷新食谱、目标份数、品质保护（金/3★、紫+金、全部可用）、批量烹饪、自动烹饪至目标；可做/进度/状态显示 |
+| **Hội thoại &amp; Cutscene** | Tự bỏ qua hội thoại, tua nhanh + tốc độ thoại, tự chọn đáp án 1, tự bỏ qua cutscene; nhận thưởng hằng ngày 1 chạm | Auto Skip Dialogue, Fast-Forward + Dialog Speed, Auto Reply Option #1, Auto Skip Cutscene; 1-click Daily Claim All | 自动跳过对话、快进与对话速度、自动选第 1 项、自动跳过过场；一键每日领取 |
 
 </details>
 
 <details>
-<summary><strong>5. Keybinds, Settings &amp; Debug — Phím tắt, Cài đặt &amp; Chẩn đoán · 快捷键、设置与诊断</strong></summary>
+<summary><strong>4. Teleport, Builder &amp; QoL — Dịch chuyển, Xây dựng &amp; Tiện ích · 传送、建造与便利</strong></summary>
 
-- **Keybinds:** Gán phím nóng riêng cho từng tính năng di chuyển, tự động hóa, dịch chuyển và dựng đảo.
-- **Settings &amp; UI:** Giao diện **Tiếng Việt / English / 简体中文** với chuẩn hóa **Unicode NFC** hiển thị dấu tiếng Việt &amp; CJK chuẩn xác, tùy chỉnh màu nhấn, độ trong suốt, tỉ lệ HUD và chế độ hiển thị / ẩn / đổi UID.
-- **Debug Diagnostics:** Kiểm tra trạng thái nạp symbol IL2CPP trực tiếp và soi thông tin Entity thời gian thực.
+| Nhóm · Group | Tiếng Việt | English | 简体中文 |
+| --- | --- | --- | --- |
+| **Dịch chuyển · Teleport** | TP tới Quest đang theo dõi, lưu Waypoint, TP tới **người chơi khác**, **NPC trên đảo**, waypoint đã lưu (bấm để TP, nút xoá) | TP to Quest, Save Waypoint, TP to **other players**, **island NPCs** and saved waypoints (click to TP, delete button) | 传送到追踪任务、保存路标、传送到**其他玩家**、**岛屿 NPC** 与已存路标（点击传送、可删除） |
+| **Nhận thưởng · Daily** | Nhận thưởng hằng ngày 1 chạm (Daily Claim All) kèm trạng thái sẵn sàng | 1-click Daily Claim All with live ready status | 一键每日领取全部并显示就绪状态 |
+| **Chế độ xây · Build Mode** | Builder Unlimited Zoom, camera từ trên xuống, tỉ lệ cọ địa hình, bỏ giới hạn tải + hệ số tải, đặt đồ mọi nơi | Builder Unlimited Zoom, Top-Down Camera, Terrain Brush Scale, Build Load Limit Bypass + Load Mult, Place Objects Anywhere | 建造无限缩放、俯视镜头、地形笔刷倍率、解除负载限制与负载倍数、任意放置 |
+| **Tiện ích · QoL Tools** | Quét giá chợ nông sản bạn bè, Server Unstuck, ánh sáng đảo (Default / Dawn / Noon / Dusk / Night), bật/tắt Collection Tracker HUD, đặt lại bộ đếm | Scan Friend Crop Market, Server Unstuck, Island Lighting presets (Default / Dawn / Noon / Dusk / Night), Collection Tracker HUD toggle, Reset Counter | 扫描好友农作物市场、服务器脱困、岛屿光照预设（默认/黎明/正午/黄昏/夜晚）、收集统计 HUD 开关、重置计数 |
+| **Thống kê · Tracker** | Tổng đã bắt, số sinh vật hiếm, tốc độ bắt mỗi phút, thời gian, lần bắt gần nhất | Total caught, rare count, catch rate per minute, elapsed time, last catch | 总捕获数、稀有数量、每分钟捕获速度、耗时、最近捕获 |
+
+</details>
+
+<details>
+<summary><strong>5. HUD, PhotonPanel &amp; Diagnostics — HUD, Bảng điều khiển &amp; Chẩn đoán · HUD、控制面板与诊断</strong></summary>
+
+- **Overlay HUD:** Watermark góc trên bên trái (`Photon · v2.0.0 · Connected · Fish: N`), **Collection Tracker** góc trên bên phải (tổng / hiếm / tốc độ / lần gần nhất), toast thông báo ở dưới và gợi ý phím tắt ở chân menu.
+- **PhotonPanel.exe (C# .NET 10 WPF):** 10 tab — *Launcher &amp; Key, Movement &amp; Physics, ESP Display, Auto Gather, Auto Fishing, Teleport &amp; Daily, World, General &amp; Protection, Friend Crop Market, Collection*; kết nối DLL qua Named Pipe `\\.\pipe\PhotonV2Ipc`, xem log trực tiếp, sửa &amp; lưu config, kích hoạt / đăng xuất key, nút **PANIC STOP**, chuyển ngôn ngữ VI / EN / ZH.
+- **Chẩn đoán · Diagnostics:** Nút **Reload photon_probe.lua**, trạng thái **Bridge** (`xLua ON · N slots`), pha **License**, hạn key, **HWID**, đường dẫn IPC, toạ độ người chơi.
 
 </details>
 
@@ -229,23 +307,40 @@
 <a id="safety"></a>
 ## 🛡️ An toàn &amp; Cấu trúc dự án · Safety &amp; Project Layout · 安全机制与项目结构
 
-- **`FaultGuard` (SEH Isolation):** Mỗi module chạy trong khung bảo vệ `/EHa` riêng; nếu một hook hoặc lời gọi IL2CPP gặp sự cố, hệ thống tự cách ly đúng module đó thay vì văng game.
-- **`Safe Mode` on Game Update:** Khi khởi chạy, Photon so dấu vân tay `GameAssembly.dll` với `knownGameBuild`; nếu game vừa cập nhật phiên bản mới, toàn bộ hook tính năng được tạm giữ chờ bạn xác nhận trong Menu.
-- **Panic Stop &amp; Backup:** Nhấn <kbd>End</kbd> để tắt sạch mọi tính năng tức thời; cấu hình hỏng được tự động khôi phục từ `photon_config.json.bak`.
+- **Không vá game, không hook render:** Photon v2 **không sửa `.text`** của `GameAssembly.dll`, **không dùng MinHook**, **không hook `IDXGISwapChain::Present`**. Lõi Rust mượn luồng chính của xLua bằng cách hoán đổi nguyên tử con trỏ `lua_pcall` / `lua_pcallk` trong `.data` để chạy `photon_core.lua` đã rút gọn, kết hợp cầu nối chỉ-đọc `il2cpp_get_api_table`.
+- **Overlay độc lập:** Cửa sổ `WS_EX_LAYERED` alpha theo từng pixel + GDI+ DIB, tự vẽ menu &amp; ESP — không phụ thuộc DX11/DX12, không can thiệp vào vòng render của game.
+- **Payload mã hóa (PHT2):** `Photon.pht2` là `Photon.dll` được mã hóa **AES-256-GCM** (nonce ngẫu nhiên, kiểm tra toàn vẹn); `Photon_Loader.exe` giải mã trong bộ nhớ (có thể qua `PhotonKernel.sys` hoặc fallback user-mode).
+- **Bản quyền (bản Key):** Kích hoạt qua Cloudflare Worker + D1, phản hồi ký **ECDSA P-256** và gắn **HWID**; lưu cache offline tối đa 24 giờ, tự kiểm tra lại mỗi 15 phút. Chưa có key hợp lệ thì menu chỉ hiện màn hình kích hoạt. Bản **NoKey** mở sẵn không cần key.
+- **Bảo vệ &amp; chống dịch ngược:** Tên biến/hàm Lua được rút gọn (77 hàm + 1.421 biến), `PhotonPanel.exe` được **Obfuscar** đổi tên lớp/phương thức/trường và **ẩn chuỗi**, chuỗi nhạy cảm trong DLL được XOR lúc biên dịch, kèm kiểm tra anti-debug và ẩn module (PEB / PE header / thread cloaking).
+- **Panic Stop:** Nhấn <kbd>End</kbd> để tắt sạch mọi tính năng tức thời; cấu hình được chuẩn hóa &amp; clamp khi nạp.
 
 ```text
 PetitPlanet-Photon/
-├── CMakeLists.txt           # Cấu hình build CMake (photon_core, Photon.dll, Photon_Loader.exe, Photon_Tests.exe)
-├── loader/                  # Bộ nạp Photon_Loader.exe (Windows GUI / injector)
-├── image/                   # Ảnh minh họa giao diện cho README
-├── src/
-│   ├── core/                # Config JSON + .bak, Logger, Math, Obfuscation, FaultGuard Safety, Unicode NFC
-│   ├── il2cpp/              # Lớp giao tiếp & tra cứu metadata IL2CPP runtime
-│   ├── game/                # GameBridge snapshot & offsets đồng bộ trên Unity Main Thread
-│   ├── hooks/               # Hook DirectX 11 / DirectX 12 DXGI Present & WndProc
-│   ├── ui/                  # Theme & Menu Dear ImGui đa ngôn ngữ (VI / EN / ZH)
-│   └── features/            # ESP, TuTu Card ESP, Automation, Fishing, Auto-Cook, BuildLimits, Outfit, Teleport...
-└── tests/                   # Photon_Tests.exe — unit test cho các module logic thuần & cấu hình
+├── photon_rs/                 # Lõi Rust (crate photon_rs → Photon.dll, cdylib)
+│   ├── src/
+│   │   ├── lib.rs             # DllMain, slot chữ ký LEAFSIG1, mutex hiện diện
+│   │   ├── overlay.rs         # Cửa sổ overlay WS_EX_LAYERED + vòng lặp input
+│   │   ├── ui/                # Menu + ESP GDI+ và i18n (VI / EN / ZH)
+│   │   ├── xlua_bridge.rs     # Cầu nối xLua, hàng đợi LuaCommand, telemetry
+│   │   ├── il2cpp_bridge.rs   # Cầu nối chỉ-đọc il2cpp_get_api_table
+│   │   ├── pipe_server.rs     # Named Pipe NDJSON IPC (\\.\pipe\PhotonV2Ipc)
+│   │   ├── license.rs         # Kích hoạt key + cache offline (feature license)
+│   │   ├── crypto.rs          # PHT2 AES-256-GCM, SHA-256, HMAC
+│   │   ├── config.rs          # CoreConfig JSON + clamp/sanitize
+│   │   ├── outfit.rs          # Danh mục trang phục (Set / Ẩn / Theo loại)
+│   │   └── antidebug.rs · stealth.rs · obf.rs · win_ffi.rs
+│   ├── lua/                   # photon_core.lua + photon_core.min.lua + bảng map
+│   ├── examples/ui_preview.rs # Render ảnh chụp README không cần game
+│   ├── scripts/               # minify_lua.py, export_symbol_map.py
+│   └── build_photon_rs.ps1    # Pipeline build 1 lệnh
+├── photon_panel/              # Bảng điều khiển C# .NET 10 WPF (PhotonPanel.exe) + obfuscar.xml
+├── loader/                    # Photon_Loader.exe (bộ nạp LEAFSIG1)
+├── kernel/                    # PhotonKernel.sys (bộ nạp kernel-mode, tùy chọn)
+├── license_server/            # Cloudflare Worker + D1 (máy chủ key, riêng tư)
+├── discord_bot/               # Bot Discord đồng bộ trang quản trị key
+├── assets/                    # Logo, icon, danh mục trang phục
+├── docs/ui_preview/           # Ảnh chụp giao diện overlay
+└── image/                     # Ảnh minh họa cho README
 ```
 
 ---
@@ -256,31 +351,37 @@ PetitPlanet-Photon/
 ### Yêu cầu · Prerequisites · 环境要求
 
 - **Windows 10 / 11 (x64)**
-- **Visual Studio 2022** (*Desktop development with C++* / MSVC toolset)
-- **CMake ≥ 3.20**
-- Kết nối Internet ở lần configure đầu tiên để CMake `FetchContent` tự tải:
-  - `MinHook v1.3.3` · `Dear ImGui v1.91.8` · `nlohmann/json v3.11.3`
+- **Rust toolchain** (stable, target `x86_64-pc-windows-msvc`, `cargo`)
+- **.NET 10 SDK** (build `PhotonPanel.exe`) + công cụ **Obfuscar** (`dotnet tool install -g Obfuscar.GlobalTool`)
+- **Python 3** (rút gọn Lua &amp; xuất bảng ánh xạ symbol)
+- **PowerShell 5.1+**
 
 ### Lệnh Build &amp; Chạy Unit Tests (PowerShell)
 
 ```powershell
-# 1. Configure CMake (x64)
-cmake -S . -B build -A x64
+cd photon_rs
 
-# 2. Build Release binaries
-cmake --build build --config Release --parallel
+# 1. Unit tests cho cả hai bộ tính năng (NoKey / Key)
+cargo test --offline
+cargo test --offline --no-default-features --features license
 
-# 3. Run isolated core logic unit tests
-.\build\Release\Photon_Tests.exe
+# 2. Pipeline đầy đủ: rút gọn Lua → test → build NoKey + Key → pack PHT2
+#    → PhotonPanel + Obfuscar → xuất photon_symbol_map.txt
+.\build_photon_rs.ps1
 ```
 
 ### Sản phẩm đầu ra · Output Binaries · 构建产物
 
 | Tệp · Artifact | Mô tả · Description |
 | :--- | :--- |
-| `build/Release/Photon.dll` | Thư viện nội bộ chứa hook DX11/DX12, IL2CPP bridge, menu ImGui và toàn bộ tính năng |
-| `build/Release/Photon_Loader.exe` | Trình nạp DLL gọn nhẹ vào tiến trình game |
-| `build/Release/Photon_Tests.exe` | Bộ kiểm thử độc lập cho cấu hình, toán học, Unicode NFC, Card ESP, Fishing logic, Auto-Cook, Dialog &amp; Automation |
+| `Photon.dll` (NoKey / Key) | Lõi Rust: cầu nối xLua, overlay GDI+, menu &amp; ESP, IPC, license (bản Key) |
+| `Photon.pht2` | Payload `Photon.dll` mã hóa AES-256-GCM (`photon_pack.exe pack Photon.dll Photon.pht2`) |
+| `Photon_Loader.exe` | Bộ nạp DLL vào tiến trình game (hỗ trợ `LEAFSIG1` + `PhotonKernel.sys`) |
+| `PhotonKernel.sys` | Bộ nạp kernel-mode tùy chọn (tự ký / test signing) |
+| `PhotonPanel.exe` | Bảng điều khiển WPF single-file đã obfuscate (Obfuscar + HideStrings) |
+| `photon_symbol_map.txt` | Bảng ánh xạ tên Lua + C# đã rút gọn (chỉ cho dev, **không** đóng gói phát hành) |
+
+> Tạo lại ảnh chụp README: `cargo run --example ui_preview --offline -- <out_dir> en` (thêm `--no-default-features --features license` để render màn hình kích hoạt key).
 
 ---
 
@@ -324,4 +425,4 @@ cmake --build build --config Release --parallel
 > Photon được phát triển dựa trên nền tảng nghiên cứu và tham khảo từ dự án **Iris** ([PetitPlanet-Iris](https://github.com/thunderpub/PetitPlanet-Iris)). Trân trọng cảm ơn **thunderpub** và **tsingten**.
 
 **Thư viện mã nguồn mở · Open-Source Libraries · 第三方开源库:**
-[MinHook](https://github.com/TsudaKageyu/minhook) (BSD-2-Clause) · [Dear ImGui](https://github.com/ocornut/imgui) (MIT) · [nlohmann/json](https://github.com/nlohmann/json) (MIT)
+[Rust](https://www.rust-lang.org/) · [xLua](https://github.com/Tencent/xLua) · [serde / serde_json](https://github.com/serde-rs/serde) · [Obfuscar](https://github.com/obfuscar/obfuscar) · [.NET 10 / WPF](https://dotnet.microsoft.com/) · [Cloudflare Workers &amp; D1](https://workers.cloudflare.com/)
